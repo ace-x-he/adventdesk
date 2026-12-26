@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Goudy+Bookletter+1911&display=swap');
 
 * {
     box-sizing: border-box;
@@ -48,7 +48,7 @@ section {
     background-color: #c8a26a;
     background-image: url("https://www.transparenttextures.com/patterns/45-degree-fabric-light.png");
     border: 8px solid #8a6432;
-    box-shadow: 0 14x 32px rgba(74,53,32,0.35);
+    box-shadow: 0 14px 32px rgba(74,53,32,0.35);
 }
 
 .notebook {
