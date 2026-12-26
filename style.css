@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px 26px 10px 186px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background: #b8b8b8;
+    color: #222222;
+    font-family: 'Goudy Bookletter 1911', serif;
+    text-align: center;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 6cqh 0;
+}
+
+.drawer {
+    display: none;
+}
+
+aside a {
+    display: block;
+    margin-top: 8px;
+    padding: 7px 10px;
+    color: #e6e6e6;
+    font-weight: bold;
+    text-decoration: none;
+}
